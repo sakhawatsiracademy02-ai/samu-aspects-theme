@@ -1,0 +1,6 @@
+{
+  "name": "Asme",
+  "description": "A highly-stylized, cinematic single-page landing site featuring liquid glass components, custom-looped background videos, and elegant typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
